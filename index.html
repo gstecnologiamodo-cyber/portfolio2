@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriel de Souza — ServiceNow Developer Jr | CSA • CAD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            graphite: '#07090E',
+            surface: '#0D111A',
+            electric: '#2563EB',
+            cyanGlow: '#22D3EE',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #07090E;
+      color: #E2E8F0;
+      background-image:
+        radial-gradient(circle at 15% 12%, rgba(37, 99, 235, 0.16), transparent 42%),
+        radial-gradient(circle at 85% 18%, rgba(34, 211, 238, 0.1), transparent 36%);
+    }
+    .glass-card {
+      background: rgba(13, 17, 26, 0.84);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .no-print { display: none !important; }
+      .glass-card {
+        background: #ffffff !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+      }
+      a { color: #0f172a !important; text-decoration: none !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-electric/30 selection:text-cyanGlow">
+  <header class="no-print sticky top-0 z-50 border-b border-slate-800/80 bg-graphite/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="#topo" class="font-display text-base font-bold tracking-tight text-white">
+        GABRIEL DE SOUZA<span class="text-cyanGlow">.</span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm text-slate-300 md:flex">
+        <a href="#sentinelops" class="hover:text-cyanGlow transition">SentinelOps</a>
+        <a href="#competencias" class="hover:text-cyanGlow transition">Stack Dev</a>
+        <a href="#formacao" class="hover:text-cyanGlow transition">CSA &amp; CAD</a>
+        <a href="#experiencia" class="hover:text-cyanGlow transition">Histórico</a>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <button onclick="window.print()" type="button"
+                class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-cyanGlow/60 hover:text-cyanGlow transition">
+          Salvar PDF
+        </button>
+        <a href="https://github.com/gstecnologiamodo-cyber/SentinelOps" target="_blank" rel="noreferrer"
+           class="rounded-lg border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-cyanGlow/60 hover:text-cyanGlow transition">
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/gabrieldesouza26/" target="_blank" rel="noreferrer"
+           class="rounded-lg bg-electric px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-500 transition">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo" class="mx-auto max-w-5xl space-y-10 px-6 py-12">
+    <!-- Hero Dev Jr -->
+    <section class="glass-card rounded-2xl p-7 md:p-8">
+      <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <div class="flex items-center gap-5">
+          <div class="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl border border-cyanGlow/30 bg-slate-900">
+            <img src="Screenshot_7.jpg" alt="Gabriel de Souza"
+                 onerror="this.style.display='none'; document.getElementById('avatar-fallback').classList.remove('hidden');"
+                 class="h-full w-full object-cover object-top" />
+            <div id="avatar-fallback" class="hidden flex h-full w-full items-center justify-center font-display text-2xl font-bold text-cyanGlow">
+              GS
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-cyanGlow/30 bg-cyanGlow/10 px-3 py-0.5 font-mono text-xs text-cyanGlow">
+              <span>ServiceNow Developer Jr</span>
+              <span>•</span>
+              <span>CSA Certified</span>
+              <span>•</span>
+              <span>CAD Certified</span>
+            </div>
+            <h1 class="font-display text-3xl font-bold text-white sm:text-4xl">Gabriel de Souza</h1>
+            <p class="text-sm text-slate-300">São Paulo/SP • (11) 97803-9218 • Gstecnologia.modo@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="no-print flex flex-wrap gap-2.5 text-xs">
+          <button id="copy-email" type="button"
+                  class="rounded-xl bg-electric px-4 py-2.5 font-semibold text-white hover:bg-blue-500 transition">
+            Copiar e-mail
+          </button>
+          <a href="https://github.com/gstecnologiamodo-cyber/SentinelOps" target="_blank" rel="noreferrer"
+             class="rounded-xl border border-slate-700 bg-surface px-4 py-2.5 font-medium text-slate-200 hover:border-cyanGlow/50 transition">
+            Ver SentinelOps
+          </a>
+        </div>
+      </div>
+
+      <p class="mt-6 border-t border-slate-800/80 pt-5 text-sm leading-relaxed text-slate-300 sm:text-base">
+        <strong class="text-white">ServiceNow Developer Júnior</strong> certificado <strong class="text-cyanGlow">CSA</strong> e
+        <strong class="text-cyanGlow">CAD</strong>, bacharel em Sistemas de Informação. Foco em desenvolvimento de aplicações
+        customizadas, JavaScript, Script Includes, Flow Designer e testes automatizados (ATF), comprovado na construção
+        do <strong class="text-white">SentinelOps</strong>.
+      </p>
+
+      <div class="mt-5 grid gap-3 sm:grid-cols-3">
+        <div class="rounded-xl border border-slate-800 bg-graphite/70 p-3.5">
+          <div class="font-mono text-xs text-cyanGlow">Certificação Oficial</div>
+          <div class="mt-1 text-sm font-semibold text-white">CSA + CAD ServiceNow</div>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-graphite/70 p-3.5">
+          <div class="font-mono text-xs text-cyanGlow">Projeto Autoral</div>
+          <div class="mt-1 text-sm font-semibold text-white">SentinelOps (5/5 ATF)</div>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-graphite/70 p-3.5">
+          <div class="font-mono text-xs text-cyanGlow">Desenvolvimento</div>
+          <div class="mt-1 text-sm font-semibold text-white">JS • Script Includes • Flow</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projeto Principal -->
+    <section id="sentinelops" class="glass-card rounded-2xl p-7 md:p-8 space-y-6">
+      <div class="flex flex-col justify-between gap-4 border-b border-slate-800 pb-4 md:flex-row md:items-center">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-cyanGlow">Case Principal — Desenvolvimento na Plataforma</p>
+          <h2 class="mt-1 font-display text-2xl font-bold text-white">
+            SentinelOps — IT Change Risk &amp; Operations Intelligence
+          </h2>
+        </div>
+        <div class="no-print flex flex-wrap gap-2">
+          <a href="https://github.com/gstecnologiamodo-cyber/SentinelOps" target="_blank" rel="noreferrer"
+             class="inline-flex items-center rounded-xl bg-electric px-4 py-2 font-mono text-xs font-semibold text-white hover:bg-blue-500 transition">
+            Repositório GitHub
+          </a>
+          <a href="https://github.com/gstecnologiamodo-cyber/SentinelOps/tree/main/docs/images" target="_blank" rel="noreferrer"
+             class="inline-flex items-center rounded-xl border border-cyanGlow/40 bg-cyanGlow/10 px-4 py-2 font-mono text-xs text-cyanGlow hover:bg-cyanGlow/20 transition">
+            Prints (docs/images)
+          </a>
+        </div>
+      </div>
+
+      <p class="text-sm leading-relaxed text-slate-300">
+        Aplicação escopada no ServiceNow para avaliação automatizada de riscos em mudanças de TI, unindo regras de negócio
+        em JavaScript, orquestração em Flow Designer, governança via Quality Gate e validação com 5/5 testes no ATF.
+      </p>
+
+      <div class="grid gap-3 text-sm text-slate-300 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-slate-800 bg-graphite/70 p-4">
+          <div class="font-mono text-xs text-cyanGlow">Script Includes</div>
+          <p class="mt-1 text-xs">Motor de cálculo e pontuação automatizada de risco por mudança.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-graphite/70 p-4">
+          <div class="font-mono text-xs text-cyanGlow">Validações de Risco</div>
+          <p class="mt-1 text-xs">Plano de rollback, conflitos de agendamento e análise de dependências.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-graphite/70 p-4">
+          <div class="font-mono text-xs text-cyanGlow">Flow &amp; Quality Gate</div>
+          <p class="mt-1 text-xs">Execução automática via Flow Designer, histórico e gate de aprovação.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-graphite/70 p-4">
+          <div class="font-mono text-xs text-cyanGlow">ATF Suite (5/5)</div>
+          <p class="mt-1 text-xs">Cobertura de testes automatizados garantindo estabilidade das regras.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack Dev -->
+    <section id="competencias" class="space-y-4">
+      <h2 class="font-display text-2xl font-bold text-white">Competências para Developer Jr</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+        <div class="glass-card rounded-2xl p-5 space-y-1.5">
+          <div class="font-mono text-xs text-cyanGlow">ServiceNow App Dev</div>
+          <p class="text-sm text-slate-300">CSA, CAD, aplicações e tabelas customizadas, Script Includes, Flow Designer e ITSM.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-5 space-y-1.5">
+          <div class="font-mono text-xs text-cyanGlow">Código &amp; Qualidade</div>
+          <p class="
